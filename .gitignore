@@ -1,0 +1,94 @@
+# ========================
+# Python
+# ========================
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# 数据库
+*.db
+*.sqlite3
+*.sqlite
+
+# 日志
+*.log
+logs/
+
+# ========================
+# 运行时数据 (自动生成)
+# ========================
+
+# FAISS 向量索引
+backend/faiss_index/
+
+# 上传文件目录
+backend/uploads/
+
+# 环境变量 (含敏感信息)
+.env
+.env.local
+.env.*.local
+
+# ========================
+# Node.js / 前端
+# ========================
+
+# 依赖
+node_modules/
+
+# 构建产物
+frontend/dist/
+dist/
+
+# 缓存
+.cache/
+.npm/
+
+# ========================
+# IDE / 编辑器
+# ========================
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ========================
+# 操作系统
+# ========================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# 测试 & 覆盖率
+# ========================
+
+test_*.py
+htmlcov/
+.coverage
+coverage.xml
+pytest_cache/
+
+# ========================
+# 打包 & 构建
+# ========================
+
+build/
+dist/
+*.egg-info/
+*.egg
